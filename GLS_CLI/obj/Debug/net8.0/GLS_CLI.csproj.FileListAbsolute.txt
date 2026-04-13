@@ -1,0 +1,16 @@
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\bin\Debug\net8.0\GLS_CLI.exe
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\bin\Debug\net8.0\GLS.txt
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\bin\Debug\net8.0\GLS_CLI.deps.json
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\bin\Debug\net8.0\GLS_CLI.runtimeconfig.json
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\bin\Debug\net8.0\GLS_CLI.dll
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\bin\Debug\net8.0\GLS_CLI.pdb
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\GLS_CLI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\GLS_CLI.AssemblyInfoInputs.cache
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\GLS_CLI.AssemblyInfo.cs
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\GLS_CLI.csproj.CoreCompileInputs.cache
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\GLS_CLI.sourcelink.json
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\GLS_CLI.dll
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\refint\GLS_CLI.dll
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\GLS_CLI.pdb
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\GLS_CLI.genruntimeconfig.cache
+C:\Users\szabo\source\repos\GLS_CLI\GLS_CLI\obj\Debug\net8.0\ref\GLS_CLI.dll

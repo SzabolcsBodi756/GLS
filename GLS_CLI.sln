@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GLS_CLI", "GLS_CLI\GLS_CLI.csproj", "{95D697C4-E63E-43E1-8B28-8E79178E0A02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GLS_CLITests", "GLS_CLITests\GLS_CLITests.csproj", "{B31C17BA-FABC-40CC-B818-EB4CCADB9012}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GLS_WPF", "GLS_WPF\GLS_WPF.csproj", "{3FB603D2-D7AE-467E-A6F1-1F2E6B04B6F1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{95D697C4-E63E-43E1-8B28-8E79178E0A02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95D697C4-E63E-43E1-8B28-8E79178E0A02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95D697C4-E63E-43E1-8B28-8E79178E0A02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95D697C4-E63E-43E1-8B28-8E79178E0A02}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B31C17BA-FABC-40CC-B818-EB4CCADB9012}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B31C17BA-FABC-40CC-B818-EB4CCADB9012}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B31C17BA-FABC-40CC-B818-EB4CCADB9012}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B31C17BA-FABC-40CC-B818-EB4CCADB9012}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3FB603D2-D7AE-467E-A6F1-1F2E6B04B6F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FB603D2-D7AE-467E-A6F1-1F2E6B04B6F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FB603D2-D7AE-467E-A6F1-1F2E6B04B6F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FB603D2-D7AE-467E-A6F1-1F2E6B04B6F1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {33733BC3-0C60-4017-82BB-A1AD5B78C83E}
+	EndGlobalSection
+EndGlobal
